@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="دموی تعاملی افزونه مدیروانا: اعلان سفارش ووکامرس، فاکتور، موجودی و گزارش فروش در بله.">
+<meta name="theme-color" content="#122844">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<title>مدیروانا — دموی تعاملی افزونه اعلان سفارش ووکامرس</title>
+<link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/landing.css">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+<link rel="stylesheet" href="assets/css/invoice.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#demo">رفتن به دموی تعاملی</a>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></symbol><symbol id="i-connect" viewBox="0 0 24 24"><path d="M8 8V3m8 5V3M5 8h14v3a7 7 0 0 1-14 0zM12 18v4"/></symbol><symbol id="i-orders" viewBox="0 0 24 24"><path d="M4 3h16v19l-4-2-4 2-4-2-4 2z M8 8h8M8 12h8M8 16h4"/></symbol><symbol id="i-manage" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4.5l9 5"/></symbol><symbol id="i-design" viewBox="0 0 24 24"><path d="M4 20l1-5L17 3q2-2 4 2L9 19zM14 6l4 4M13 21h8"/></symbol><symbol id="i-report" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5M13 16V4M18 16V8"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M9 9a3 3 0 1 1 4 3l-1 1v1M12 17h.01"/></symbol><symbol id="i-ok" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M7 12l3 3 7-7"/></symbol><symbol id="i-error" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M12 7v6M12 17h.01"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M12 6v6l4 2"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z M9 12l2 2 4-4"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M22 20v-2a4 4 0 0 0-3-3.9 M16 2.1a4 4 0 0 1 0 7.8"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8 M21 3v5h-5"/></symbol><symbol id="i-db" viewBox="0 0 24 24"><path d="M12 8c4.4 0 8-1.3 8-3s-3.6-3-8-3-8 1.3-8 3 3.6 3 8 3z M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7 M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2 M6 14h12v8H6z"/></symbol><symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol></svg>
+
+<header class="site-head">
+  <div class="wrap-x">
+    <a class="brand" href="#top"><b class="brand-mark"><svg viewBox="0 0 32 32"><path d="M6 5h20v17H15l-7 5v-5H6z M11 13l4 4 7-7"/></svg></b> مدیروانا <small data-version>۱٫۰٫۰</small></a>
+    <nav class="top-nav" aria-label="منوی اصلی">
+      <a href="#top">معرفی افزونه</a>
+      <a href="#features">امکانات</a>
+      <a href="#demo">پیش‌نمایش پنل</a>
+      <a href="#themes">طراحی فاکتور</a>
+      <a href="#faq">سوالات متداول</a>
+      <a href="#buy">خرید از راست‌چین</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-primary" data-buy href="#">لینک خرید به‌زودی</a>
+      <button type="button" class="menu-btn" aria-label="منو" aria-expanded="false"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap-x hero-grid">
+    <div>
+      <div class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-ok"/></svg> فروشگاهت همیشه همراهته</div>
+      <h1>سفارش‌های فروشگاهت،<br><em>مستقیم توی بله!</em></h1>
+      <p class="lead">با مدیروانا، سفارشات ووکامرس، فاکتورهای اختصاصی، هشدار موجودی و گزارش‌های فروش را مستقیماً در پیام‌رسان بله دریافت کنید.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary pulse" href="#demo"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg> تجربه دموی آنلاین</a>
+        <a class="btn btn-ghost" href="#themes">مشاهده نمونه فاکتور</a>
+      </div>
+      <p class="hero-note">سفارش و ارسال پیام در مرورگر شما شبیه‌سازی می‌شوند. <span class="demo-badge">نسخه نمایشی</span></p>
+      <ul class="hero-checks">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> محصول ایرانی</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> پنل کاملاً فارسی</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> سازگار با ووکامرس</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> پشتیبانی از چند گیرنده</li>
+      </ul>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="mock-card mock-invoice"><img id="hero-invoice" alt="" src="assets/images/invoice-sample-ocean.jpg" width="720" height="973" fetchpriority="high"></div>
+      <div class="mock-phone">
+        <div class="ph-head"><span class="ph-av">ب</span><div><div>مدیروانا</div><small style="color:#7d8c99;font-weight:500">فروشگاه نمونه</small></div></div>
+        <div class="ph-msg"><img id="hero-phone-img" alt="" src="assets/images/invoice-sample-ocean.jpg" width="720" height="973" loading="lazy"><div id="hero-phone-cap">فاکتور سفارش آزمایشی ۱۰۲۴ | فروشگاه نمونه<br>مبلغ نهایی: ۱٬۱۲۰٬۰۰۰ تومان</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="features">
+  <div class="wrap-x">
+    <div class="sec-head reveal"><div class="kicker" style="color:var(--green)">چرا مدیروانا؟</div><h2>یک افزونه برای سفارش، فاکتور، انبار و فروش</h2><p>با یک سفارش آزمایشی، فاکتور بسازید و ببینید هر گیرنده چه پیامی دریافت می‌کند.</p></div>
+    <div class="features">
+      <article class="feature reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v19l-4-2-4 2-4-2-4 2z M8 8h8M8 12h8M8 16h4"/></svg></i><h3>اعلان سفارش</h3><p>با تغییر وضعیت سفارش، پیام متنی یا فاکتور تصویری به مقصدهای تعیین‌شده در بله می‌رسد. برای کانال فقط اعلام ثبت سفارش ارسال می‌شود.</p></article>
+      <article class="feature reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20l1-5L17 3q2-2 4 2L9 19zM14 6l4 4M13 21h8"/></svg></i><h3>فاکتور تصویری فارسی</h3><p>پنج قالب دریایی، زنبق، مسی، کاغذی و جنگلی با لوگو، مهر، امضا، تاریخ شمسی و چاپ A4 و A5.</p></article>
+      <article class="feature f-blue reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M22 20v-2a4 4 0 0 0-3-3.9 M16 2.1a4 4 0 0 1 0 7.8"/></svg></i><h3>تا ۱۱ مقصد سفارش</h3><p>مقصد اصلی به‌علاوه ۱۰ گیرنده دیگر؛ برای هر کدام نوع پیام کامل یا خلاصه و رونوشت هشدار انبار جداگانه تنظیم می‌شود.</p></article>
+      <article class="feature f-amber reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4.5l9 5"/></svg></i><h3>هشدار موجودی</h3><p>موجودی کم، اتمام و تأمین مجدد با حد هشدار عمومی یا اختصاصی هر کالا به مقصد مدیریت یا انبار می‌رود.</p></article>
+      <article class="feature f-purple reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5M13 16V4M18 16V8"/></svg></i><h3>گزارش فروش</h3><p>گزارش روزانه، هفتگی (شنبه‌ها)، ماهانه و یادآوری سفارش‌های بدون تغییر در ساعت محلی سایت.</p></article>
+      <article class="feature f-red reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8 M21 3v5h-5"/></svg></i><h3>تلاش مجدد خودکار</h3><p>اگر بله محدودیت ارسال بدهد، صف ارسال با تأخیر نمایی دوباره تلاش می‌کند و وضعیت هر مقصد در گزارش دیده می‌شود.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section alt" id="how">
+  <div class="wrap-x">
+    <div class="sec-head reveal"><div class="kicker" style="color:var(--green)">شروع سریع</div><h2>چهار قدم تا دریافت فاکتور در بله</h2><p>همین مسیر در پنل افزونه و در دموی زیر قابل آزمایش است.</p></div>
+    <ol class="steps">
+      <li class="reveal"><h3>ساخت ربات</h3><p>در بله با بازوی پدر یک ربات بسازید و توکن را نگه دارید. توکن را با ربات‌های آیدی‌یاب به اشتراک نگذارید.</p></li>
+      <li class="reveal"><h3>اتصال در وردپرس</h3><p>توکن را در «اتصال به بله» وارد کنید و پس از تأیید، نام ربات را کنترل کنید.</p></li>
+      <li class="reveal"><h3>تعیین مقصد</h3><p>آیدی گفتگوی خصوصی، گروه مجاز یا کانال را با «یافتن آیدی» یا بررسی مقصد تنظیم کنید.</p></li>
+      <li class="reveal"><h3>آزمایش و فعال‌سازی</h3><p>پیام و فاکتور آزمایشی بفرستید؛ اگر در بله رسید، ارسال اعلان سفارش را روشن کنید.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="demo-sec" id="demo">
+ <div class="wrap-x">
+  <div class="demo-intro reveal">
+    <div><div class="kicker" style="color:var(--green)">دموی تعاملی</div><h2>پنل مدیروانا را خودتان امتحان کنید</h2>
+    <p>سفارش آزمایشی ثبت کنید، مقصدها را تغییر دهید، موجودی را کم و زیاد کنید و پیام‌های شبیه‌سازی‌شده را در پنل «گفتگوهای بله» ببینید. تغییرات فقط در مرورگر خودتان ذخیره می‌شود.</p></div>
+    <span class="demo-badge">همه داده‌ها و ارسال‌ها ساختگی‌اند</span>
+  </div>
+  <div class="demo-shell">
+   <div class="admin-frame">
+    <div class="admin-bar"><b>پیشخوان وردپرس</b><span>پیشخوان ← مدیروانا</span><span class="dots"><i></i><i></i><i></i></span></div>
+    <div class="by" dir="rtl">
+     <div class="by-demo-tools" role="toolbar" aria-label="ابزارهای دمو">
+       <span class="demo-badge">ابزار دمو • بخشی از افزونه نیست</span>
+       <div class="by-actions">
+         <button type="button" class="primary" data-sim="order">ثبت سفارش آزمایشی</button>
+         <button type="button" data-sim="random">سفارش سریع</button>
+         <button type="button" data-fail-toggle aria-pressed="false">خطای ارسال در سفارش بعدی</button>
+         <button type="button" data-see-chat>مشاهده پیام‌ها</button>
+         <button type="button" data-reset>بازنشانی دمو</button>
+       </div>
+     </div>
+     <header class="by-row"><div class="by-actions"><b class="by-mark"><svg viewBox="0 0 32 32"><path d="M6 5h20v17H15l-7 5v-5H6z M11 13l4 4 7-7"/></svg></b><h2 style="font-size:25px;font-weight:850">مدیروانا</h2><small dir="ltr" data-version>1.0.0</small></div>
+     <div class="by-actions"><span class="by-tag" data-status>اتصال تأیید نشده</span><a href="#help" data-help>راهنمای فارسی ↗</a></div></header>
+     <nav aria-label="مدیروانا"><a href="#home" data-tab="home"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>پیشخوان</a><a href="#connect" data-tab="connect"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8V3m8 5V3M5 8h14v3a7 7 0 0 1-14 0zM12 18v4"/></svg>اتصال به بله</a><a href="#orders" data-tab="orders"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v19l-4-2-4 2-4-2-4 2z M8 8h8M8 12h8M8 16h4"/></svg>سفارشات و فاکتور</a><a href="#manage" data-tab="manage"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4.5l9 5"/></svg>موجودی و مدیریت</a><a href="#design" data-tab="design"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20l1-5L17 3q2-2 4 2L9 19zM14 6l4 4M13 21h8"/></svg>طراحی فاکتور</a><a href="#report" data-tab="report"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5M13 16V4M18 16V8"/></svg>گزارش ارسال</a><a href="#help" data-tab="help"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M9 9a3 3 0 1 1 4 3l-1 1v1M12 17h.01"/></svg>راهنما</a></nav>
+     <form id="by-settings" onsubmit="return false">
+     <div data-page="home connect">
+      <section class="by-hero">
+       <div class="by-row"><div><div class="by-kicker">ربات فروشگاه</div><h2 data-bot>اتصال به بله</h2></div><a href="#help" data-help>ساخت ربات در بله ↗</a></div>
+       <div class="by-actions"><input type="text" readonly aria-label="توکن نمایشی ربات" id="by-token" dir="ltr" autocomplete="off" placeholder="DEMO ••••••••"><button class="primary" type="button" data-do="bot">اتصال و تأیید</button></div>
+       <p>یک ربات برای همه اعلان‌ها کافی است. در این دمو توکن نمایشی آماده است و به اطلاعات واقعی شما نیازی نیست.</p>
+      </section>
+     </div>
+     <div data-page="connect" hidden><section><h2>مدیریت اتصال</h2><p>در این صفحه فقط اتصال آزمایشی را امتحان کنید. در نسخه نصب‌شده روی فروشگاه، توکن را از بازوی پدر بگیرید و در تنظیمات مدیروانا وارد کنید. توکن را با دیگران به اشتراک نگذارید.</p>
+      <p data-bot-at>آخرین تأیید ربات</p><label class="by-switch"><span>قطع اتصال آزمایشی هنگام ذخیره تنظیمات</span><input type="checkbox" role="switch" data-k="clear_token"></label></section></div>
+     <div data-page="home">
+      <div class="by-row by-title"><h2>نمای امروز</h2><small><span data-today></span>　•　به‌روزرسانی هر دقیقه</small></div>
+      <div class="by-grid by-stats"><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v19l-4-2-4 2-4-2-4 2z M8 8h8M8 12h8M8 16h4"/></svg></i><span>سفارش امروز</span><strong>۰</strong></section><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5M13 16V4M18 16V8"/></svg></i><span>فروش امروز</span><strong>۰</strong></section><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M7 12l3 3 7-7"/></svg></i><span>ارسال موفق</span><strong>۰</strong></section><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M12 7v6M12 17h.01"/></svg></i><span>ارسال ناموفق</span><strong>۰</strong></section><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4.5l9 5"/></svg></i><span>موجودی کم</span><strong>۰</strong></section><section><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22a10 10 0 1 1 .01 0M12 6v6l4 2"/></svg></i><span>در صف ارسال</span><strong>۰</strong></section></div>
+      <p>آمار ارسال مربوط به مقصدهای سفارش‌های ثبت‌شده امروز است. موجودی کم، وضعیت فعلی انبار را نشان می‌دهد.</p>
+      <h2 class="by-title">تنظیمات سریع</h2>
+      <div class="by-grid by-cards"><section data-card="connect"><div class="by-row"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 8V3m8 5V3M5 8h14v3a7 7 0 0 1-14 0zM12 18v4"/></svg></i><span class="by-tag">نیاز به تنظیم</span></div><h3>اتصال به بله</h3><p></p><a href="#connect">تنظیمات <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a></section><section data-card="orders"><div class="by-row"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h16v19l-4-2-4 2-4-2-4 2z M8 8h8M8 12h8M8 16h4"/></svg></i><span class="by-tag">نیاز به تنظیم</span></div><h3>سفارشات و فاکتور</h3><p></p><a href="#orders">تنظیمات <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a></section><section data-card="manage"><div class="by-row"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M8 4.5l9 5"/></svg></i><span class="by-tag">نیاز به تنظیم</span></div><h3>موجودی و مدیریت</h3><p></p><a href="#manage">تنظیمات <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg></a></section></div>
+     </div>
+     <div data-page="orders" hidden><div class="by-grid by-two">
+      <div><section><h2>سفارشات و فاکتور</h2><label class="by-switch"><span>ارسال اعلان سفارش</span><input type="checkbox" role="switch" data-k="on"></label><div class="by-chat" data-id="orders"><div class="by-row"><label for="by-orders">آیدی مقصد سفارشات</label><a href="#help" data-help dir="ltr">@ShowChatdBot ↗</a></div><div class="by-actions"><input dir="ltr" type="text" id="by-orders" data-k="chat_id" placeholder="123456789" autocomplete="off"><button type="button" data-do="find">یافتن آیدی</button><button type="button" data-do="verify">بررسی مقصد</button></div><select aria-label="گفتگوهای پیدا شده" hidden></select><output></output></div>
+       <p>گفتگوی خصوصی، گروه یا کانال را انتخاب کنید. علامت منفی آیدی گروه را نگه دارید. برای کانال عمومی از ‎@username استفاده کنید.</p>
+       <div class="by-actions"><button type="button" data-do="message" data-target="orders">پیام آزمایشی</button><button type="button" data-do="invoice" data-target="orders">فاکتور آزمایشی</button></div></section>
+       <section><h3>زمان ارسال سفارش</h3><label class="by-switch"><span>در حال انجام</span><input type="checkbox" role="switch" data-k="processing"></label><label class="by-switch"><span>تکمیل شده</span><input type="checkbox" role="switch" data-k="completed"></label><label class="by-switch"><span>پرداخت در محل در انتظار بررسی</span><input type="checkbox" role="switch" data-k="cod"></label><label class="by-switch"><span>همه سفارش‌های در انتظار بررسی</span><input type="checkbox" role="switch" data-k="include_on_hold"></label><p>اولین وضعیت انتخاب‌شده باعث ارسال می‌شود. تغییرات بعدی فاکتور تکراری نمی‌فرستند.</p></section></div>
+      <div><section><div class="by-row"><h3>محتوای فاکتور</h3><a href="#design">طراحی فاکتور ←</a></div><label class="by-switch"><span>ارسال تصویر همراه متن</span><input type="checkbox" role="switch" data-k="send_invoice"></label>
+       <label>نوع پیام مقصد اصلی<select data-k="summary"><option value="0">فاکتور کامل</option><option value="1">خلاصه سفارش</option></select></label>
+       <label class="by-switch"><span>اجازه ارسال کامل به گروه کارکنان</span><input type="checkbox" role="switch" data-group-approval></label>
+       <p>گروه بدون تأیید فقط خلاصه می‌گیرد. برای کانال فقط ثبت سفارش اعلام می‌شود.</p></section>
+       <section><h3>اطلاعات قابل نمایش در پیام کامل</h3><label class="by-switch"><span>نام و اطلاعات تماس</span><input type="checkbox" role="switch" data-k="contact"></label><label class="by-switch"><span>نشانی‌ها و کد پستی</span><input type="checkbox" role="switch" data-k="address"></label><label class="by-switch"><span>یادداشت مشتری</span><input type="checkbox" role="switch" data-k="notes"></label><label class="by-switch"><span>پیوند مدیریت سفارش</span><input type="checkbox" role="switch" data-k="link"></label>
+       <label>کلیدهای مجاز تسویه‌حساب<textarea data-k="extra_fields" dir="ltr" rows="2" placeholder="_billing_national_code"></textarea></label><p>هر کلید در یک خط. با پنهان کردن نام یا نشانی، فیلدهای تکمیلی نیز از پیام حذف می‌شوند.</p></section></div>
+     </div>
+     <section><details><summary>گیرندگان دیگر سفارشات (<span data-routes-count>۰</span>)</summary><p>برای افزودن، ردیف خالی را پر کنید. برای حذف، آیدی را پاک کنید. اجازه ارسال کامل فقط برای کارکنان مجاز است.</p><div id="by-routes"></div></details></section></div>
+     <div data-page="manage" hidden>
+      <div class="by-grid by-two"><div>
+       <section><h2>موجودی و مدیریت</h2><label class="by-switch"><span>استفاده از آیدی بخش سفارشات</span><input type="checkbox" role="switch" data-k="reuse"></label><div class="by-chat" data-id="management"><div class="by-row"><label for="by-management">آیدی مدیریت</label><a href="#help" data-help dir="ltr">@ShowChatdBot ↗</a></div><div class="by-actions"><input dir="ltr" type="text" id="by-management" data-k="management" placeholder="123456789" autocomplete="off"><button type="button" data-do="find">یافتن آیدی</button><button type="button" data-do="verify">بررسی مقصد</button></div><select aria-label="گفتگوهای پیدا شده" hidden></select><output></output></div>
+        <p>گفتگوی خصوصی یا گروه مجاز را انتخاب کنید. خاموش کردن سفارشات، این بخش را متوقف نمی‌کند.</p>
+        <div class="by-effective"><strong>مقصد نهایی</strong><div class="by-row">انبار <bdi dir="ltr" data-place="inventory"></bdi></div><div class="by-row">گزارش و یادآوری <bdi dir="ltr" data-place="sales"></bdi></div></div>
+        <div class="by-actions"><button type="button" data-do="message" data-target="inventory">آزمایش انبار</button><button type="button" data-do="message" data-target="sales">آزمایش مدیریت</button></div></section>
+       <section><details><summary>تنظیمات پیشرفته مقصدها</summary><p>کادر خالی از آیدی مدیریت استفاده می‌کند.</p><div class="by-chat" data-id="inventory"><div class="by-row"><label for="by-inventory">مقصد اختصاصی انبار</label><a href="#help" data-help dir="ltr">@ShowChatdBot ↗</a></div><div class="by-actions"><input dir="ltr" type="text" id="by-inventory" data-k="inventory" placeholder="123456789" autocomplete="off"><button type="button" data-do="find">یافتن آیدی</button><button type="button" data-do="verify">بررسی مقصد</button></div><select aria-label="گفتگوهای پیدا شده" hidden></select><output></output></div><div class="by-chat" data-id="sales"><div class="by-row"><label for="by-sales">مقصد اختصاصی فروش</label><a href="#help" data-help dir="ltr">@ShowChatdBot ↗</a></div><div class="by-actions"><input dir="ltr" type="text" id="by-sales" data-k="sales" placeholder="123456789" autocomplete="off"><button type="button" data-do="find">یافتن آیدی</button><button type="button" data-do="verify">بررسی مقصد</button></div><select aria-label="گفتگوهای پیدا شده" hidden></select><output></output></div></details></section>
+      </div><div>
+       <section><h3>هشدارهای انبار</h3><label class="by-switch"><span>اعلان‌های موجودی</span><input type="checkbox" role="switch" data-k="stock"></label><label class="by-switch"><span>موجودی کم</span><input type="checkbox" role="switch" data-k="low"></label><label class="by-switch"><span>اتمام موجودی</span><input type="checkbox" role="switch" data-k="out"></label><label class="by-switch"><span>تأمین مجدد</span><input type="checkbox" role="switch" data-k="restock"></label>
+        <label>حد هشدار عمومی<input type="number" min="0" data-k="limit" placeholder="پیش‌فرض ووکامرس (۲)"></label><p>حد تعیین‌شده در محصول یا تنوع اولویت دارد.</p><small data-stock-result></small></section>
+       <section><h3>گزارش‌های فروش</h3><label class="by-switch"><span>روزانه</span><input type="checkbox" role="switch" data-k="daily"></label><label class="by-switch"><span>هفتگی • شنبه‌ها</span><input type="checkbox" role="switch" data-k="weekly"></label><label class="by-switch"><span>ماهانه • اول ماه میلادی</span><input type="checkbox" role="switch" data-k="monthly"></label><label class="by-switch"><span>یادآوری سفارش بدون تغییر</span><input type="checkbox" role="switch" data-k="stalled"></label>
+        <div class="by-grid by-two"><label>ساعت ارسال<input type="time" data-k="time"></label><label>مهلت سفارش (ساعت)<input type="number" min="1" max="8760" data-k="stalled_hours"></label></div>
+        <p>زمان محلی سایت • Asia/Tehran. گزارش فوری شامل فروش امروز است و به مقصد ذخیره‌شده می‌رود.</p>
+        <div class="by-actions"><button type="button" data-digest="now">ارسال گزارش اکنون</button></div>
+        <p class="by-demo-hint"><span class="demo-badge">دمو</span> اجرای زمان‌بندی را بدون انتظار ببینید:</p>
+        <div class="by-actions"><button type="button" class="by-mini" data-digest="daily">گزارش روزانه</button><button type="button" class="by-mini" data-digest="weekly">گزارش هفتگی</button><button type="button" class="by-mini" data-digest="monthly">گزارش ماهانه</button><button type="button" class="by-mini" data-digest="stalled">یادآوری سفارش</button></div>
+        <p data-digest-result></p></section>
+      </div></div>
+      <section><div class="by-row"><h3>شبیه‌ساز موجودی انبار</h3><span class="demo-badge">ابزار دمو</span></div><p>موجودی را تغییر دهید تا هشدار «موجودی کم»، «پایان موجودی» یا «تأمین مجدد» مطابق منطق افزونه ساخته شود.</p><div id="by-stock-table"></div></section>
+     </div>
+     <div data-page="design" hidden><div class="by-grid by-two"><div>
+      <section><h2>طراحی فاکتور</h2><div class="by-templates"><label><input type="radio" name="theme" value="ocean" data-k="theme"><span class="ocean"></span>دریایی</label><label><input type="radio" name="theme" value="iris" data-k="theme"><span class="iris"></span>زنبق</label><label><input type="radio" name="theme" value="clay" data-k="theme"><span class="clay"></span>مسی</label><label><input type="radio" name="theme" value="paper" data-k="theme"><span class="paper"></span>کاغذی</label><label><input type="radio" name="theme" value="forest" data-k="theme"><span class="forest"></span>جنگلی</label></div>
+       <div class="by-row"><label for="by-color">رنگ تأکیدی</label><div class="by-actions"><input id="by-color" type="color" data-k="accent" value="#007b78"><button type="button" id="by-reset">رنگ قالب</button></div></div>
+       <div class="by-row by-media" data-key="logo"><strong>لوگو</strong><img alt="" hidden><div class="by-actions"><button type="button" data-media="choose">انتخاب تصویر</button><button type="button" data-media="clear">حذف</button></div></div><div class="by-row by-media" data-key="stamp"><strong>مهر</strong><img alt="" hidden><div class="by-actions"><button type="button" data-media="choose">انتخاب تصویر</button><button type="button" data-media="clear">حذف</button></div></div><div class="by-row by-media" data-key="signature"><strong>امضا</strong><img alt="" hidden><div class="by-actions"><button type="button" data-media="choose">انتخاب تصویر</button><button type="button" data-media="clear">حذف</button></div></div>
+       <label class="by-switch"><span>تصویر کوچک کالاها</span><input type="checkbox" role="switch" data-k="thumbs"></label><label class="by-switch"><span>تاریخ شمسی</span><input type="checkbox" role="switch" data-k="jalali"></label>
+       <label>پایین فاکتور<input data-k="footer" name="footer" maxlength="64"></label></section>
+      <section><h3>آغاز پیام کامل</h3><p>متغیرها را در متن بگذارید. برای بازنشانی متن را خالی کنید.</p><code dir="ltr">{name} {number} {total} {products} {address} {phone} {payment} {delivery} {tracking} {date}</code><textarea data-k="intro" aria-label="متن آغازین" rows="3" maxlength="800" placeholder="سفارش {number} از {name} به مبلغ {total} ثبت شد."></textarea><output id="by-intro"></output></section>
+     </div><div><section class="by-preview"><div class="by-row"><h3>پیش‌نمایش زنده</h3><span class="by-tag">اطلاعات ساختگی</span></div>
+      <img id="by-invoice" alt="پیش‌نمایش فاکتور نمونه" width="1200" height="1622"><div class="by-pages" data-pagecount></div>
+      <div class="by-export"><button type="button" data-export="png">دانلود PNG</button><button type="button" data-export="pdf">دانلود PDF</button><button type="button" data-export="a4">چاپ A4</button><button type="button" data-export="a5">چاپ A5</button></div>
+      <p>چاپ برچسب پستی ۱۰×۱۵ در صفحه هر سفارش در دسترس است.</p></section></div></div></div>
+     <div data-page="help" hidden><section><div class="by-row"><h2>راهنمای مدیروانا</h2><span class="by-tag">خلاصه راهنمای افزونه</span></div>
+      <h3>آیدی شخصی</h3><p>به ربات خود پیام بدهید، «یافتن آیدی» را بزنید و نام خودتان را انتخاب کنید. برای دریافت آیدی شخصی می‌توانید <bdi dir="ltr">@ShowChatdBot</bdi> را در بله باز کنید. هیچ توکن یا اطلاعات سفارشی برای این سرویس نفرستید.</p>
+      <h3>گروه</h3><p>ربات فروشگاه را با اجازه ارسال به گروه اضافه کنید. پیامی خطاب به آن بفرستید و گروه را با عنوان و آیدی خودش انتخاب کنید. علامت منفی را حذف نکنید.</p>
+      <h3>کانال عمومی یا خصوصی</h3><p>مجوز انتشار بدهید. برای کانال عمومی نام کاربری با @ و برای کانال خصوصی فقط آیدی عددی معتبر دریافتی از بله را وارد کنید. از لینک دعوت نمی‌توان آیدی ساخت.</p>
+      <h3>پیش از فعال‌سازی</h3><p>مقصد را بررسی کنید، پیام آزمایشی بفرستید و دریافت آن را در بله کنترل کنید. گزارش مدیریتی به کانال ارسال نمی‌شود.</p>
+      <h3>مسیر پیشنهادی در این دمو</h3><ol class="by-steps"><li>در «سفارشات و فاکتور» با «یافتن آیدی» یک گفتگوی ساختگی انتخاب کنید و «بررسی مقصد» را بزنید.</li><li>«ثبت سفارش آزمایشی» را بزنید و پیام و فاکتور را در پنل «گفتگوهای بله» ببینید.</li><li>در «طراحی فاکتور» قالب، رنگ و لوگو را عوض کنید و PDF یا PNG بگیرید.</li><li>در «موجودی و مدیریت» موجودی کالا را به صفر برسانید و سپس تأمین کنید.</li><li>«خطای ارسال در سفارش بعدی» را روشن کنید و تلاش مجدد را در «گزارش ارسال» ببینید.</li></ol>
+     </section></div>
+     <div class="by-save" hidden><span>تغییرات در این دمو بلافاصله در مرورگر شما اعمال می‌شوند.</span><button class="primary" type="submit">ذخیره تنظیمات</button></div>
+     </form>
+     <div data-page="report" hidden><section><div class="by-actions by-seg"><button type="button" data-view="report">گزارش ارسال</button><button type="button" data-view="sales">فروش</button><button type="button" data-view="inventory">ناموجودها</button></div><div id="by-report-view"></div></section></div>
+     <div class="by-toast" role="status" hidden></div>
+     <dialog id="by-confirm"><h3>تأیید تغییرات</h3><p></p><div class="by-actions"><button class="primary" type="button" value="yes">تأیید می‌کنم</button><button type="button" value="no">بازگشت</button></div></dialog>
+     <dialog id="by-order" class="by-order" aria-labelledby="os-title"><div class="by-row"><h3 id="os-title">ثبت سفارش آزمایشی ووکامرس</h3><span class="demo-badge">شبیه‌سازی</span></div>
+      <p>تعداد کالاها و روش پرداخت را انتخاب کنید. از مشخصات نمونه استفاده کنید.</p><div class="by-lines"></div>
+      <div class="by-grid by-two"><label>مشتری<select id="os-customer"></select></label><label>روش ارسال<select id="os-ship"></select></label><label>روش پرداخت<select id="os-pay"></select></label><label>کوپن تخفیف<select id="os-coupon"></select></label></div>
+      <label>یادداشت مشتری<select id="os-note"></select></label>
+      <label class="by-switch"><span>مالیات بر ارزش افزوده ۱۰٪</span><input type="checkbox" role="switch" id="os-tax"></label>
+      <div class="by-calc"></div><p data-will></p>
+      <div class="by-actions"><button class="primary" type="button" value="place">ثبت سفارش</button><button type="button" value="cancel">انصراف</button></div></dialog>
+     <input type="file" id="by-file" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
+    </div>
+   </div>
+   <aside class="bale-sim" aria-label="گفتگوهای شبیه‌سازی‌شده بله">
+     <header><div class="t"><span>گفتگوهای بله</span><button type="button" data-back-panel>بازگشت به پنل</button><span class="demo-badge">شبیه‌سازی</span></div><small>پیام‌ها فقط در همین صفحه ساخته می‌شوند و به بله ارسال نمی‌شوند.</small></header>
+     <div class="bale-tabs" role="tablist"></div>
+     <div style="padding:6px 12px;border-bottom:1px solid var(--line);font-size:12px;display:flex;justify-content:space-between;gap:8px;align-items:center"><span data-chat-title></span><button type="button" data-clear-chat style="border:none;background:none;color:var(--muted);cursor:pointer;font-size:12px">پاک کردن</button></div>
+     <div class="bale-chat" aria-live="polite"></div>
+     <div class="bale-foot">ربات نمونه <bdi dir="ltr">@DemoShopBot</bdi> • همه آیدی‌ها و نام‌ها ساختگی‌اند.</div>
+   </aside>
+  </div>
+ </div>
+</section>
+<section class="section alt" id="themes">
+  <div class="wrap-x">
+    <div class="sec-head reveal"><div class="kicker" style="color:var(--green)">طراحی فاکتور</div><h2>پنج قالب فاکتور، ساخته‌شده از همان چیدمان افزونه</h2><p>تصاویر زیر همین حالا در مرورگر شما از روی داده ساختگی ساخته شده‌اند. روی هر قالب بزنید تا در دمو انتخاب شود.</p></div>
+    <div class="themes-strip"><button type="button" class="theme-card reveal" data-pick="ocean"><img data-theme="ocean" alt="قالب فاکتور دریایی" width="300" height="400" loading="lazy">دریایی</button><button type="button" class="theme-card reveal" data-pick="iris"><img data-theme="iris" alt="قالب فاکتور زنبق" width="300" height="400" loading="lazy">زنبق</button><button type="button" class="theme-card reveal" data-pick="clay"><img data-theme="clay" alt="قالب فاکتور مسی" width="300" height="400" loading="lazy">مسی</button><button type="button" class="theme-card reveal" data-pick="paper"><img data-theme="paper" alt="قالب فاکتور کاغذی" width="300" height="400" loading="lazy">کاغذی</button><button type="button" class="theme-card reveal" data-pick="forest"><img data-theme="forest" alt="قالب فاکتور جنگلی" width="300" height="400" loading="lazy">جنگلی</button></div>
+  </div>
+</section>
+<section class="section" id="privacy">
+  <div class="wrap-x">
+    <div class="sec-head reveal"><div class="kicker" style="color:var(--green)">حریم خصوصی مشتری</div><h2>هر مقصد فقط همان چیزی را می‌بیند که باید</h2><p>قوانین زیر در کد افزونه پیاده شده‌اند و در دمو هم دقیقاً همین‌طور رفتار می‌کنند.</p></div>
+    <div class="privacy">
+      <article class="feature reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z M9 12l2 2 4-4"/></svg></i><h3>کانال</h3><p>به کانال عمومی یا خصوصی فقط پیام «یک سفارش جدید ثبت شد.» می‌رسد؛ بدون نام، نشانی، مبلغ یا تصویر فاکتور.</p></article>
+      <article class="feature f-amber reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M22 20v-2a4 4 0 0 0-3-3.9 M16 2.1a4 4 0 0 1 0 7.8"/></svg></i><h3>گروه</h3><p>گروه مقصد اصلی تا وقتی «اجازه ارسال کامل به گروه کارکنان» روشن نشود فقط خلاصه سفارش می‌گیرد. گزارش و هشدار انبار فقط به گروه تأییدشده می‌رود.</p></article>
+      <article class="feature f-blue reveal"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg></i><h3>محتوای پیام کامل</h3><p>نمایش این موارد جداگانه قابل خاموش شدن است:</p><ul><li>نام و اطلاعات تماس</li><li>نشانی‌ها و کد پستی</li><li>یادداشت مشتری</li><li>پیوند مدیریت سفارش</li></ul></article>
+    </div>
+  </div>
+</section>
+<section class="section alt" id="requirements">
+  <div class="wrap-x req">
+    <div class="reveal"><div class="kicker" style="color:var(--green)">نیازمندی‌ها</div><h2 style="font-size:clamp(24px,3vw,32px);font-weight:850;margin:8px 0 12px">پیش از نصب بررسی کنید</h2><p style="color:var(--muted)">مدیروانا روی هاست معمولی وردپرس کار می‌کند. اگر کتابخانه تصویر در دسترس نباشد، ارسال متنی فعال می‌ماند.</p></div>
+    <ul class="reveal">
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> وردپرس ۵٫۸ به بالا و PHP ۷٫۴ به بالا با نسخه سازگار ووکامرس</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> نسخه راست‌چین به ionCube Loader سازگار با PHP، افزونه مدیریت لایسنس راست‌چین و لایسنس فعال دامنه نیاز دارد.</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> برای فاکتور تصویری: GD با پشتیبانی JPEG و FreeType</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> برای تاریخ شمسی: افزونه Intl در PHP</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> زمان‌بندی وردپرس (WP-Cron) و دسترسی HTTPS هاست به tapi.bale.ai</li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg> سازگار با ذخیره‌سازی سفارش با کارایی بالا (HPOS) در ووکامرس</li>
+    </ul>
+  </div>
+</section>
+<section class="section" id="faq">
+  <div class="wrap-x">
+    <div class="sec-head reveal"><h2>سوالات رایج</h2></div>
+    <div class="faq">
+      <details><summary>برای همه اعلان‌ها چند ربات لازم است؟</summary><p>یک ربات کافی است. همان توکن برای سفارش‌ها، هشدار انبار و گزارش فروش استفاده می‌شود و فقط پس از تأیید بله ذخیره می‌شود.</p></details>
+      <details><summary>سفارش را به چند نفر یا گروه می‌توان فرستاد؟</summary><p>یک مقصد اصلی و حداکثر ۱۰ گیرنده دیگر، یعنی ۱۱ مقصد. آیدی تکراری فقط یک بار پیام می‌گیرد.</p></details>
+      <details><summary>اگر بله پیام را نپذیرد چه می‌شود؟</summary><p>در محدودیت ارسال، صف با تأخیر افزایشی دوباره تلاش می‌کند. وضعیت هر مقصد در «گزارش ارسال» دیده می‌شود. «ارسال شده» یعنی سرویس بله درخواست را پذیرفته است.</p></details>
+      <details><summary>با تغییر وضعیت سفارش، فاکتور دوباره ارسال می‌شود؟</summary><p>خیر. اولین وضعیت انتخاب‌شده در «زمان ارسال سفارش» باعث ارسال می‌شود و تغییرات بعدی فاکتور تکراری نمی‌فرستند.</p></details>
+      <details><summary>گزارش‌های فروش چه زمانی ارسال می‌شوند؟</summary><p>در ساعت تعیین‌شده به وقت محلی سایت: روزانه، هفتگی در روز شنبه و ماهانه در روز اول ماه میلادی. گزارش فوری هم با یک دکمه ارسال می‌شود.</p></details>
+      <details><summary>چطور فاکتور را با لوگوی خودم ببینم؟</summary><p>در تب «طراحی فاکتور» تصویر لوگو را انتخاب و یکی از پنج قالب را امتحان کنید. پیش‌نمایش همان‌جا تغییر می‌کند و می‌توانید خروجی PDF یا تصویر بگیرید.</p></details>
+      <details><summary>انبار می‌تواند هشدارها را جدا از گروه فروش دریافت کند؟</summary><p>بله. در «موجودی و مدیریت» بخش «تنظیمات پیشرفته مقصدها» را باز کنید و برای انبار یک آیدی جداگانه بگذارید. با تغییر تعداد کالا می‌توانید هشدار را در دمو ببینید.</p></details>
+      <details><summary>برای ارسال به گروه چه دسترسی لازم است؟</summary><p>ربات باید عضو گروه باشد و اجازه ارسال داشته باشد. برای ارسال فاکتور کامل، دسترسی گروه کارکنان را تأیید کنید. کانال فقط اعلان عمومی ثبت سفارش می‌گیرد.</p></details>
+      <details><summary>این دمو به بله وصل می‌شود؟</summary><p>خیر. همه سفارش‌ها، آیدی‌ها و پیام‌ها ساختگی‌اند و فقط داخل مرورگر شما ساخته می‌شوند. هیچ توکن یا داده‌ای به جایی ارسال نمی‌شود.</p></details>
+    </div>
+  </div>
+</section>
+<section class="section" id="buy" style="padding-top:0">
+  <div class="wrap-x"><div class="cta reveal"><div><h2>مدیروانا را روی فروشگاه خودتان راه بیندازید</h2><p>نصب از بخش افزونه‌های وردپرس، اتصال با یک توکن و آزمایش پیش از فعال‌سازی.</p><p class="cta-note">راهنمای فارسی مصور همراه بسته افزونه ارائه می‌شود.</p></div>
+  <div class="hero-actions" style="margin:0"><a class="btn btn-primary" data-buy href="#">لینک خرید به‌زودی</a><a class="btn btn-ghost" style="color:#fff;border-color:#3d5c7d" href="#demo">دوباره امتحان کنید</a></div></div></div>
+</section>
+</main>
+<footer class="site-foot"><div class="wrap-x"><span>مدیروانا • فروشگاهت همیشه همراهته • نسخه <span data-version>۱٫۰٫۰</span> • افزونه اعلان سفارش، فاکتور، موجودی و گزارش فروش برای ووکامرس</span><span>این صفحه نسخه نمایشی است و داده‌های آن ساختگی‌اند.</span></div></footer>
+<span class="demo-badge demo-ribbon">نسخه نمایشی</span>
+<dialog id="lightbox" class="lightbox"><button type="button" aria-label="بستن">×</button><img alt=""></dialog>
+<div class="print-area" aria-hidden="true"></div>
+<style id="print-size"></style>
+<script defer src="config.js"></script>
+<script defer src="assets/js/demo-data.js"></script>
+<script defer src="assets/js/notifications.js"></script>
+<script defer src="assets/js/invoice-designer.js"></script>
+<script defer src="assets/js/order-simulator.js"></script>
+<script defer src="assets/js/inventory.js"></script>
+<script defer src="assets/js/reports.js"></script>
+<script defer src="assets/js/dashboard.js"></script>
+<script defer src="assets/js/app.js"></script>
+</body>
+</html>

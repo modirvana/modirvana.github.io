@@ -1,0 +1,16 @@
+@media(max-width:1200px){.demo-shell{grid-template-columns:1fr}.bale-sim{position:relative;top:0;height:560px}}
+@media(max-width:1024px){.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:380px;max-width:560px;margin-inline:auto;width:100%}.features,.privacy{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.themes-strip{grid-template-columns:repeat(3,1fr)}.req{grid-template-columns:1fr}}
+@media(max-width:860px){.top-nav{display:none;position:absolute;top:68px;inset-inline:0;background:var(--navy);flex-direction:column;padding:10px 20px 16px;border-top:1px solid #23415f}.top-nav.open{display:flex}.menu-btn{display:grid;place-items:center}.head-cta .btn-ghost-h{display:none}}
+@media(max-width:640px){.demo-ribbon{display:none}.wrap-x{width:calc(100% - 24px)}.hero{padding:40px 0 60px}.section{padding:56px 0}.features,.privacy,.steps{grid-template-columns:1fr}.themes-strip{grid-template-columns:repeat(2,1fr)}.cta{padding:26px}.hero-actions .btn{flex:1 1 100%}.mock-invoice{width:86%}.mock-phone{width:64%}.hero-visual{min-height:330px}.admin-frame{border-radius:14px}.by dialog .by-line{grid-template-columns:1fr 70px}.by .by-chart div{grid-template-columns:70px 1fr 56px}.head-cta .btn{padding:6px 12px}.brand small{display:none}}
+@media(max-width:380px){.head-cta .btn{font-size:13px;padding:6px 10px}.themes-strip{grid-template-columns:1fr 1fr;gap:8px}}
+
+.by .by-demo-tools,.bale-sim{scroll-margin-top:84px}
+.bale-chat{overflow-anchor:none}
+.bale-sim [data-back-panel],.by .by-demo-tools [data-see-chat]{display:none}
+@media(max-width:1200px){
+  .by .by-demo-tools [data-see-chat]{display:inline-flex;align-items:center;color:#006955}
+  .bale-sim [data-back-panel]{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:4px 10px;background:#d3fbef;color:#10354c;border:none;border-radius:10px;font:inherit;font-size:12px;cursor:pointer}
+  .bale-sim{height:clamp(408px,calc(100svh - 104px),680px)}
+  .bale-sim header .t{flex-wrap:wrap}
+  .by .by-demo-tools button,.bale-tabs button{min-height:44px}
+}

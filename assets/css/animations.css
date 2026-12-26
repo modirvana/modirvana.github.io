@@ -1,0 +1,8 @@
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #65e2bf66}50%{box-shadow:0 0 0 10px #65e2bf00}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.hero .mock-card,.hero .mock-phone{animation:rise .8s ease both}.hero .mock-phone{animation-delay:.25s}
+.by .flash{animation:pop .3s ease}
+.btn-primary.pulse{animation:pulse 2.2s infinite}

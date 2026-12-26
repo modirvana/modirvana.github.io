@@ -1,0 +1,10 @@
+.by .by-preview img#by-invoice{background:#fff;cursor:zoom-in}
+.by .by-preview .by-pages{display:flex;gap:6px;justify-content:center;font-size:12px;color:var(--muted)}
+.print-area{display:none}
+@media print{
+ body>*:not(.print-area){display:none!important}
+ .print-area{display:block!important}
+ .print-area img{width:100%;display:block;max-height:277mm;object-fit:contain;object-position:top center;break-inside:avoid}
+ .print-area img+img{break-before:page}
+ body{background:#fff}
+}
